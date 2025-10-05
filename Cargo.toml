@@ -1,0 +1,16 @@
+[package]
+name = "rust-lld-38460"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tree-sitter = { version = "0.25.6", features = ["wasm"] }
+wasmtime = { version = "29", default-features = false, features = [
+    "async",
+    "demangle",
+    "runtime",
+    "cranelift",
+    "component-model",
+    "incremental-cache",
+    "parallel-compilation",
+] }
